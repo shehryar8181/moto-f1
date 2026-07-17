@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <style>
+        .step {
+            display: none;
+        }
+
+        .step.active {
+            display: block;
+        }
+
+        .custom-table th,
+        .custom-table td {
+            vertical-align: middle;
+            background-color: #f2f2f2;
+            border: 1px solid #dee2e6;
+        }
+
+        .custom-table thead th {
+            background-color: #092b52;
+            color: #fff;
+        }
+    </style>
+
+    <nav class="navbar navbar-expand-lg py-4 position-absolute w-100 top-0 start-0">
+        <div class="container">
+            <div class="d-flex d-lg-none justify-content-end w-100">
+                <button class="navbar-toggler bg-transparent"
+                    style="min-width:  50px!important; background: transparent !important; box-shadow: none !important;"
+                    type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+                    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon">
+                        <svg width="40" height="22" viewBox="0 0 40 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="39.6" height="4.4" rx="1" fill="#0F6CC1" />
+                            <rect y="8.8" width="39.6" height="4.4" rx="1" fill="#0F6CC1" />
+                            <rect y="17.6" width="39.6" height="4.4" rx="1" fill="#0F6CC1" />
+                        </svg>
+
+                    </span>
+                </button>
+            </div>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto gap-5 mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="text-capitalize nav-link active" aria-current="page" href="#home">TRANG CHỦ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="text-capitalize nav-link" href="#work-section">cách hoạt động</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="text-capitalize nav-link" href="#moto-f1">lí do nên chọn</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="text-capitalize nav-link" href="#tem-section">tem token</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="text-capitalize nav-link dropdown-toggle" href="#" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <img src="./assets/vt.svg" alt="">
+                        </a>
+                        <ul class="dropdown-menu bg-transparent border-0">
+                            <li>
+                                <a class="dropdown-item" href="index.html">
+                                    <img src="./assets/en.svg" alt="">
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section overflow-visible">
+        <div class="container text-center">
+            <div>
+                <h1>TEM MOTO-F1</h1>
+                <h2>Xe của bạn. Ngân hàng của bạn.</h2>
+                <button class="rounded-3 mt-4 px-4 py-2" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                    Đăng ký khoản vay
+                </button>
+            </div>
+
+            <img src="./assets/laptop.png" class="hero-img" alt="">
+
+            <img src="./assets/hero-scan.svg" class="d-md-none" width="100%" alt="">
+        </div>
+        <img src="./assets/flash.svg" width="100%" class="flash d-none d-lg-block" style="pointer-events: none;" alt="">
+    </section>
+
+
+    <section class="second-section py-5">
+        <div class="container pt-5 text-center">
+            <h1 class="mb-4 text-uppercase">
+                quét biển số xe <br>
+                nhận usdt ngay lập tức.
+            </h1>
+            <p>Khoản vay thế chấp bằng xe máy. Hoạt động dựa trên nền tảng Blockchain TEM <br class="d-none d-md-block">
+                và định giá bằng AI.s</p>
+
+            <img class="mt-4 bike-img" src="./assets/bike.svg" alt="">
+        </div>
+    </section>
+
+    <section class="work-section pt-5">
+        <div id="work-section" class="work position-relative">
+            <div class="container pt-5 text-center">
+                <div class="mb-5">
+                    <h1 class="mb-4 text-uppercase">
+                        phương thức hoạt động
+                    </h1>
+                    <p>Đơn giản. Minh bạch. Có thưởng.</p>
+                </div>
+
+                <!-- desktop -->
+                <div class="row gy-4 d-none d-xl-flex">
+                    <div class="col-md-6 col-xl-4 d-flex flex-column gap-3">
+                        <div class="card text-start p-0 h-100">
+                            <div class="card-body">
+                                <h3>1. Quét biển số xe </h3>
+                                <p>Mở ứng dụng TEM MOTO-FI và quét biển số xe.</p>
+                            </div>
+                            <img src="./assets/scan.svg" class="position-relative z-5" style="max-width: 400px;" alt="">
+                        </div>
+
+                        <div class="card text-start p-0 h-100">
+                            <div class="card-body pb-0 pe-0">
+                                <h3>2. Định giá bằng AI</h3>
+                                <div class="d-flex justify-content-between align-items-start h-100">
+                                    <p>Hệ thống AI của TEM sẽ hỗ trợ định giá xe và điểm tín dụng.</p>
+                                    <img src="./assets/ai.svg" class="position-relative z-5" width="100%" height="88%"
+                                        alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-xl-4">
+                        <div class="card text-start p-0 h-100">
+                            <div class="card-body">
+                                <h3>3. Giải ngân khoản vay </h3>
+                                <p>Phê duyệt và giải ngân khoản vay bằng USDT ngay lập tức.</p>
+                            </div>
+                            <img src="./assets/loan.svg" class="position-relative z-5" width="100%" alt="">
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-xl-4 d-flex flex-column gap-3">
+                        <div class="card text-start p-0 h-100">
+                            <div class="card-body pe-0 pb-0 d-flex justify-content-between align-items-start h-100">
+                                <div>
+                                    <h3>4. Trả nợ & Tiết kiệm</h3>
+                                    <p>Sử dụng TEM khi hoàn trả khoản vay để được giảm phí..</p>
+                                </div>
+                                <img src="./assets/repay.svg" class="position-relative z-5" width="270" height="100%"
+                                    alt="">
+                            </div>
+                        </div>
+
+                        <div class="card text-start p-0 h-100">
+                            <div class="card-body pe-0 pb-0 d-flex justify-content-between align-items-start h-100">
+                                <div>
+                                    <h3>5. Nhận thưởng TEM</h3>
+                                    <p>Mỗi lượt giải ngân và hoàn <br class="d-none d-md-block"> trả khoản vay đều được
+                                        <br class="d-none d-md-block"> nhận thưởng mining
+                                        trên <br class="d-none d-md-block"> hệ
+                                        thống Blockchain.
+                                    </p>
+                                </div>
+                                <img src="./assets/earn.svg" class="position-absolute end-0 right-0 z-5" width="230"
+                                    height="100%" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- mobile -->
+                <div class="row gy-4 d-xl-none">
+                    <div class="col-md-6">
+                        <div class="card text-start p-0 h-100">
+                            <div class="card-body">
+                                <h3>1. Quét biển số xe </h3>
+                                <p>Mở ứng dụng TEM MOTO-FI và quét biển số xe.</p>
+                            </div>
+                            <img src="./assets/scan.svg" class="position-relative z-5" style="max-width: 400px;" alt="">
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="card text-start p-0 h-100">
+                            <div class="card-body pb-0 pe-0">
+                                <h3>2. Định giá bằng AI</h3>
+                                <p>Hệ thống AI của TEM sẽ hỗ trợ định giá xe và điểm tín dụng.</p>
+                                <img src="./assets/ai.svg" class="position-relative z-5" width="100%" height="260"
+                                    alt="">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="card text-start p-0 h-100">
+                            <div class="card-body">
+                                <h3>3. Giải ngân khoản vay </h3>
+                                <p>Phê duyệt và giải ngân khoản vay bằng USDT ngay lập tức.</p>
+                            </div>
+                            <img src="./assets/loan.svg" class="position-relative z-5" width="100%" height="230" alt="">
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="card text-start p-0 h-100">
+                            <div class="card-body pe-0 pb-0 h-100">
+                                <div>
+                                    <h3>4. Trả nợ & Tiết kiệm</h3>
+                                    <p>Sử dụng TEM khi hoàn trả khoản vay để được giảm phí.</p>
+                                </div>
+                                <div class="d-flex justify-content-center">
+                                    <img src="./assets/mobile.svg" class="position-relative z-5" width="170" alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="card text-start p-0 h-100">
+                            <div class="card-body pe-0 pb-0 d-flex justify-content-between align-items-start h-100">
+                                <div>
+                                    <h3>5. Nhận thưởng TEM</h3>
+                                    <p>
+                                        Mỗi lượt giải ngân và hoàn <br class="d-none d-md-block"> trả khoản vay đều được
+                                        <br class="d-none d-md-block"> nhận thưởng mining
+                                        trên <br class="d-none d-md-block"> hệ
+                                        thống Blockchain.
+                                    </p>
+                                </div>
+                                <img src="./assets/earn.svg" class="position-absolute end-0 right-0 z-5" width="230"
+                                    height="100%" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <img class="my-5 pt-5 d-none d-md-block " src="./assets/vt-card.png" width="100%" alt="">
+                <img class="my-5 pt-5 d-md-none" src="./assets/w-bottom.png" width="100%" alt="">
+            </div>
+        </div>
+
+
+        <div id="moto-f1" class="container pt-5 mt-5 text-center d-none  d-md-block">
+            <div class="mb-5">
+                <h1 class="mb-5 text-uppercase">
+                    tại sao nên chọn TEM MOTO-FI
+                </h1>
+
+                <img src="./assets/vt-bike.png" width="100%" alt="">
+
+                <img src="./assets/vt-bike-bottom.png" class="mt-5 pt-5" width="100%" alt="">
+            </div>
+        </div>
+
+        <img src="./assets/mvt-bike.png" class="d-md-none mb-5" style="margin-top: -14rem;" width="100%" alt="">
+
+
+        <section id="tem-section" class="token-section">
+            <div class="container pb-md-5 pt-5">
+                <div class="text-center pb-5">
+                    <h1 class="mb-3 text-uppercase">
+                        Tiện ích với TEM ToKEN
+                    </h1>
+
+                    <p>TEM là nền tảng cho hệ thống MOTO-FI</p>
+                </div>
+
+                <div class="row gy-4 align-items-start pb-md-5">
+                    <div class="col-lg-6 d-flex flex-column gap-4">
+                        <div class="text-center text-lg-start">
+                            <h3>1. Giảm phí</h3>
+                            <p>Giảm phí khi sử dụng TEM để trả khoản vay.</p>
+                        </div>
+
+                        <div class="text-center text-lg-start">
+                            <h3>2. Phần thưởng Mining</h3>
+                            <p>Nhận thưởng TEM cho mỗi lần yêu cầu và hoàn trả khoản vay.</p>
+                        </div>
+
+                        <div class="d-lg-none text-center my-4">
+                            <img src="./assets/tem.png" width="80%" class="token-img" alt="">
+                        </div>
+
+                        <div class="text-center text-lg-start">
+                            <h3>3. An toàn tuyệt đối</h3>
+                            <p>Tất cả thông tin khoản vay được lưu trữ với hệ thống Blockchain..</p>
+                        </div>
+
+                        <div class="text-center text-lg-start">
+                            <h3>4. Quản lý hiệu quả</h3>
+                            <p>Chủ sở hữu TEM có quyền quyết định cách nền tảng hoạt động..</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 d-flex justify-content-end d-none d-lg-flex">
+                        <img src="./assets/tem.png" width="80%" class="token-img" alt="">
+                    </div>
+                </div>
+
+                <img src="./assets/vt-token-bottom.svg" class="d-none d-md-block" width="100%" alt="">
+                <img src="./assets/vtm-token-bottom.png" class="d-md-none mt-4" width="100%" alt="">
+            </div>
+        </section>
+
+        <div class="footer text-center py-5">
+            <div class="container">
+                <img class="d-md-none" src="./assets/bank.svg" width="100%" alt="">
+                <h1 class="text-uppercase mb-4">
+                    tem moto f1
+                </h1>
+                <button class="rounded-3 mt-4 px-4 py-3" data-bs-toggle="modal" data-bs-target="#exampleModal">Đăng ký
+                    khoản vay</button>
+                <img class="d-md-none" src="./assets/soon.svg" width="100%" alt="">
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content p-2 p-md-4">
+                <div class="modal-header border-0">
+                    <h4 class="modal-title open" style="font-weight: 900; font-size: clamp(24px, 4vw, 36px);"
+                        id="exampleModalLabel">
+                        Đăng ký TEM MOTOFI
+                    </h4>
+                    <button type="button" class="btn-close"
+                        style="min-width: 20px !important; position: absolute; top: 15px; right: 15px"
+                        data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="stepForm">
+                        <!-- Step 1 -->
+                        <div class="step active">
+                            <div class="d-flex flex-column flex-md-row align-items-center gap-3">
+                                <input type="text" placeholder="Họ và tên"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px)"
+                                    class="form-control rounded-3 open py-3">
+                                <button class="py-3 px-4 btn rounded-3 text-nowrap open">
+                                    Tiếp theo
+                                </button>
+                            </div>
+
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start  px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Khách hàng sẽ nhận được 10 TEM Token khi đăng ký TEM MOTOFI.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Sau khi đăng ký thành công, nhân viên hỗ trợ sẽ liên hệ trực tiếp.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Vui lòng nhập chính xác thông tin để đơn đăng ký được xử lý.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Step 2 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row align-items-center">
+                                <input type="text" placeholder="Địa chỉ"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px)"
+                                    class="form-control rounded-3 open py-3">
+                                <button class="py-3 px-4 btn rounded-3 text-nowrap open">
+                                    Tiếp theo
+                                </button>
+                            </div>
+
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start  px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Khách hàng sẽ nhận được 10 TEM Token khi đăng ký TEM MOTOFI.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Sau khi đăng ký thành công, nhân viên hỗ trợ sẽ liên hệ trực tiếp.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Vui lòng nhập chính xác thông tin để đơn đăng ký được xử lý.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Step 3 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row align-items-center">
+                                <!-- Hidden file input -->
+                                <input type="file" id="cccdFile" class="d-none" accept="image/*">
+
+                                <!-- Readonly text field to show selected file name -->
+                                <input type="text" id="cccdFileName" placeholder="Hình ảnh CCCD"
+                                    class="form-control rounded-3 open py-3"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px);" readonly>
+
+                                <!-- Styled label triggers file input -->
+                                <label for="cccdFile" style="background-color: #B4B4B4;"
+                                    class="py-3 px-4 btn rounded-3 text-nowrap open btn-primary border-0">
+                                    Tải ảnh lên
+                                </label>
+
+                                <!-- Next button -->
+                                <button type="button" class="py-3 px-4 btn rounded-3 text-nowrap open">
+                                    Tiếp theo
+                                </button>
+                            </div>
+
+
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start  px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Khách hàng sẽ nhận được 10 TEM Token khi đăng ký TEM MOTOFI.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Sau khi đăng ký thành công, nhân viên hỗ trợ sẽ liên hệ trực tiếp.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Vui lòng nhập chính xác thông tin để đơn đăng ký được xử lý.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Step 4 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row align-items-center">
+                                <!-- Select dropdown -->
+                                <select class="form-select rounded-3 open py-3"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px);">
+                                    <option value="" selected disabled>Hãng xe máy đang sử dụng</option>
+                                    <option value="honda">Honda</option>
+                                    <option value="yamaha">Yamaha</option>
+                                    <option value="suzuki">Suzuki</option>
+                                    <option value="piaggio">Piaggio</option>
+                                    <option value="sym">SYM</option>
+                                    <option value="khac">Khác</option>
+                                </select>
+
+                                <!-- Next button -->
+                                <button type="button" class="py-3 px-4 btn rounded-3 text-nowrap open">
+                                    Tiếp theo
+                                </button>
+                            </div>
+
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start  px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Khách hàng sẽ nhận được 10 TEM Token khi đăng ký TEM MOTOFI.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Sau khi đăng ký thành công, nhân viên hỗ trợ sẽ liên hệ trực tiếp.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Vui lòng nhập chính xác thông tin để đơn đăng ký được xử lý.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Step 5 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row align-items-center">
+                                <input type="text" placeholder="Tên mẫu xe"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px)"
+                                    class="form-control rounded-3 open py-3">
+                                <button class="py-3 px-4 btn rounded-3 text-nowrap open">
+                                    Tiếp theo
+                                </button>
+                            </div>
+
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start  px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Khách hàng sẽ nhận được 10 TEM Token khi đăng ký TEM MOTOFI.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Sau khi đăng ký thành công, nhân viên hỗ trợ sẽ liên hệ trực tiếp.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Vui lòng nhập chính xác thông tin để đơn đăng ký được xử lý.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Step 6 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row align-items-center">
+                                <input type="text" placeholder="Năm sản xuất của xe"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px)"
+                                    class="form-control rounded-3 open py-3">
+                                <button class="py-3 px-4 btn rounded-3 text-nowrap open">
+                                    Tiếp theo
+                                </button>
+                            </div>
+
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start  px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Khách hàng sẽ nhận được 10 TEM Token khi đăng ký TEM MOTOFI.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Sau khi đăng ký thành công, nhân viên hỗ trợ sẽ liên hệ trực tiếp.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Vui lòng nhập chính xác thông tin để đơn đăng ký được xử lý.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Step 7 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row align-items-center">
+                                <input type="text" placeholder="Số km đã chạy"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px)"
+                                    class="form-control rounded-3 open py-3">
+                                <button class="py-3 px-4 btn rounded-3 text-nowrap open">
+                                    Tiếp theo
+                                </button>
+                            </div>
+
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start  px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Khách hàng sẽ nhận được 10 TEM Token khi đăng ký TEM MOTOFI.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Sau khi đăng ký thành công, nhân viên hỗ trợ sẽ liên hệ trực tiếp.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Vui lòng nhập chính xác thông tin để đơn đăng ký được xử lý.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Step 8 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row align-items-center">
+                                <!-- Hidden file input -->
+                                <input type="file" id="cccdFile" class="d-none" accept="image/*">
+
+                                <!-- Readonly text field to show selected file name -->
+                                <input type="text" id="cccdFileName" placeholder="Ảnh chụp giấy đăng ký xe"
+                                    class="form-control rounded-3 open py-3"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px);" readonly>
+
+                                <!-- Styled label triggers file input -->
+                                <label for="cccdFile" style="background-color: #B4B4B4;"
+                                    class="py-3 px-4 btn rounded-3 text-nowrap open btn-primary border-0">
+                                    Tải ảnh lên
+                                </label>
+
+                                <!-- Next button -->
+                                <button type="button" class="py-3 px-4 btn rounded-3 text-nowrap open">
+                                    Tiếp theo
+                                </button>
+                            </div>
+
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start  px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Khách hàng sẽ nhận được 10 TEM Token khi đăng ký TEM MOTOFI.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Sau khi đăng ký thành công, nhân viên hỗ trợ sẽ liên hệ trực tiếp.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Vui lòng nhập chính xác thông tin để đơn đăng ký được xử lý.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Step 9 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row align-items-center">
+                                <!-- Hidden file input -->
+                                <input type="file" id="cccdFile" class="d-none" accept="image/*">
+
+                                <!-- Readonly text field to show selected file name -->
+                                <input type="text" id="cccdFileName" placeholder="Ảnh chụp biển số xe"
+                                    class="form-control rounded-3 open py-3"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px);" readonly>
+
+                                <!-- Styled label triggers file input -->
+                                <label for="cccdFile" style="background-color: #B4B4B4;"
+                                    class="py-3 px-4 btn rounded-3 text-nowrap open btn-primary border-0">
+                                    Tải ảnh lên
+                                </label>
+
+                                <!-- Next button -->
+                                <button type="button" class="py-3 px-4 btn rounded-3 text-nowrap open">
+                                    Tiếp theo
+                                </button>
+                            </div>
+
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start  px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Khách hàng sẽ nhận được 10 TEM Token khi đăng ký TEM MOTOFI.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Sau khi đăng ký thành công, nhân viên hỗ trợ sẽ liên hệ trực tiếp.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Vui lòng nhập chính xác thông tin để đơn đăng ký được xử lý.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Step 10 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row align-items-center">
+                                <!-- Hidden file input -->
+                                <input type="file" id="cccdFile" class="d-none" accept="image/*">
+
+                                <!-- Readonly text field to show selected file name -->
+                                <input type="text" id="cccdFileName" placeholder="Ảnh chụp mặt trước của xe"
+                                    class="form-control rounded-3 open py-3"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px);" readonly>
+
+                                <!-- Styled label triggers file input -->
+                                <label for="cccdFile" style="background-color: #B4B4B4;"
+                                    class="py-3 px-4 btn rounded-3 text-nowrap open btn-primary border-0">
+                                    Tải ảnh lên
+                                </label>
+
+                                <!-- Next button -->
+                                <button type="button" class="py-3 px-4 btn rounded-3 text-nowrap open">
+                                    Tiếp theo
+                                </button>
+                            </div>
+
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start  px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Khách hàng sẽ nhận được 10 TEM Token khi đăng ký TEM MOTOFI.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Sau khi đăng ký thành công, nhân viên hỗ trợ sẽ liên hệ trực tiếp.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Vui lòng nhập chính xác thông tin để đơn đăng ký được xử lý.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Step 11 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row align-items-center">
+                                <!-- Hidden file input -->
+                                <input type="file" id="cccdFile" class="d-none" accept="image/*">
+
+                                <!-- Readonly text field to show selected file name -->
+                                <input type="text" id="cccdFileName" placeholder="Ảnh chụp mặt sau của xe"
+                                    class="form-control rounded-3 open py-3"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px);" readonly>
+
+                                <!-- Styled label triggers file input -->
+                                <label for="cccdFile" style="background-color: #B4B4B4;"
+                                    class="py-3 px-4 btn rounded-3 text-nowrap open btn-primary border-0">
+                                    Tải ảnh lên
+                                </label>
+
+                                <!-- Next button -->
+                                <button type="button" class="py-3 px-4 btn rounded-3 text-nowrap open">
+                                    Tiếp theo
+                                </button>
+                            </div>
+
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start  px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Khách hàng sẽ nhận được 10 TEM Token khi đăng ký TEM MOTOFI.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Sau khi đăng ký thành công, nhân viên hỗ trợ sẽ liên hệ trực tiếp.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Vui lòng nhập chính xác thông tin để đơn đăng ký được xử lý.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Step 12 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row align-items-center">
+                                <!-- Hidden file input -->
+                                <input type="file" id="cccdFile" class="d-none" accept="image/*">
+
+                                <!-- Readonly text field to show selected file name -->
+                                <input type="text" id="cccdFileName" placeholder="Ảnh chụp mặt bên phải của xe"
+                                    class="form-control rounded-3 open py-3"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px);" readonly>
+
+                                <!-- Styled label triggers file input -->
+                                <label for="cccdFile" style="background-color: #B4B4B4;"
+                                    class="py-3 px-4 btn rounded-3 text-nowrap open btn-primary border-0">
+                                    Tải ảnh lên
+                                </label>
+
+                                <!-- Next button -->
+                                <button type="button" class="py-3 px-4 btn rounded-3 text-nowrap open">
+                                    Tiếp theo
+                                </button>
+                            </div>
+
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start  px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Khách hàng sẽ nhận được 10 TEM Token khi đăng ký TEM MOTOFI.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Sau khi đăng ký thành công, nhân viên hỗ trợ sẽ liên hệ trực tiếp.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Vui lòng nhập chính xác thông tin để đơn đăng ký được xử lý.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Step 13 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row align-items-center">
+                                <!-- Hidden file input -->
+                                <input type="file" id="cccdFile" class="d-none" accept="image/*">
+
+                                <!-- Readonly text field to show selected file name -->
+                                <input type="text" id="cccdFileName" placeholder="Ảnh chụp mặt bên trái của xe"
+                                    class="form-control rounded-3 open py-3"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px);" readonly>
+
+                                <!-- Styled label triggers file input -->
+                                <label for="cccdFile" style="background-color: #B4B4B4;"
+                                    class="py-3 px-4 btn rounded-3 text-nowrap open btn-primary border-0">
+                                    Tải ảnh lên
+                                </label>
+
+                                <!-- Next button -->
+                                <button type="button" class="py-3 px-4 btn rounded-3 text-nowrap open">
+                                    Tiếp theo
+                                </button>
+                            </div>
+
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start  px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Khách hàng sẽ nhận được 10 TEM Token khi đăng ký TEM MOTOFI.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Sau khi đăng ký thành công, nhân viên hỗ trợ sẽ liên hệ trực tiếp.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Vui lòng nhập chính xác thông tin để đơn đăng ký được xử lý.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Step 14 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row align-items-center">
+                                <!-- Hidden file input -->
+                                <input type="file" id="cccdFile" class="d-none" accept="image/*">
+
+                                <!-- Readonly text field to show selected file name -->
+                                <input type="text" id="cccdFileName" placeholder="Ảnh chụp các chỗ bị hư hỏng của xe"
+                                    class="form-control rounded-3 open py-3"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px);" readonly>
+
+                                <!-- Styled label triggers file input -->
+                                <label for="cccdFile" style="background-color: #B4B4B4;"
+                                    class="py-3 px-4 btn rounded-3 text-nowrap open btn-primary border-0">
+                                    Tải ảnh lên
+                                </label>
+
+                                <!-- Next button -->
+                                <button type="button" class="py-3 px-4 btn rounded-3 text-nowrap open">
+                                    Tiếp theo
+                                </button>
+                            </div>
+
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start  px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Khách hàng sẽ nhận được 10 TEM Token khi đăng ký TEM MOTOFI.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Sau khi đăng ký thành công, nhân viên hỗ trợ sẽ liên hệ trực tiếp.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Vui lòng nhập chính xác thông tin để đơn đăng ký được xử lý.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Step 15 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row align-items-center">
+                                <input type="text" placeholder="Nhập số tiền muốn vay (chỉ nhập số, đơn vị USDT)"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px)"
+                                    class="form-control rounded-3 open py-3">
+                                <button class="py-3 px-4 btn rounded-3 text-nowrap open">
+                                    Tiếp theo
+                                </button>
+                            </div>
+
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start  px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Khách hàng sẽ nhận được 10 TEM Token khi đăng ký TEM MOTOFI.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Sau khi đăng ký thành công, nhân viên hỗ trợ sẽ liên hệ trực tiếp.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Vui lòng nhập chính xác thông tin để đơn đăng ký được xử lý.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Step 16 -->
+                        <div class="step">
+                            <div class="table-responsive">
+                                <table class="table custom-table w-100 mb-0">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col" style="width: 230px;">Họ và tên</th>
+                                            <th scope="col">Some text</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Số điện thoại</td>
+                                            <td>Some text</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Địa chỉ</td>
+                                            <td>Some text</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Hãng xe</td>
+                                            <td>Some text</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Mẫu xe</td>
+                                            <td>Some text</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Năm sản xuất</td>
+                                            <td>Some text</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Số km đã đi</td>
+                                            <td>Some text</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Số tiền vay</td>
+                                            <td>Some text</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="table-responsive">
+                                <table class="table custom-table w-100">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col" style="width: 230px;">CCCD</th>
+                                            <th scope="col">
+                                                <i class="fa-solid fa-upload"></i>
+                                                Tải ảnh lên
+                                            </th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Giấy đăng ký xe</td>
+                                            <td>
+                                                <i class="fa-solid fa-upload"></i>
+                                                Tải ảnh lên
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>Biển số xe</td>
+                                            <td>
+                                                <i class="fa-solid fa-upload"></i>
+                                                Tải ảnh lên
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="form-check">
+                                <label class="form-check-label open" for="checkDefault">
+                                    Việc xác nhận đồng nghĩa với việc cung cấp và sử dụng thông tin cá nhân
+                                </label>
+                                <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                            </div>
+
+                            <button class="w-100 py-3 px-4 rounded-4 my-3" style="max-width: 100%;">
+                                Đăngký
+                            </button>
+
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start  px-3 text-center d-flex flex-column align-items-center ">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Khách hàng sẽ nhận được 10 TEM Token khi đăng ký TEM MOTOFI.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Sau khi đăng ký thành công, nhân viên hỗ trợ sẽ liên hệ trực tiếp.
+                                </li>
+
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Vui lòng nhập chính xác thông tin để đơn đăng ký được xử lý.
+                                </li>
+                            </ul>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const steps = document.querySelectorAll(".step");
+            let currentStep = 0;
+
+            function showStep(index) {
+                steps.forEach((step, i) => {
+                    step.classList.toggle("active", i === index);
+                });
+            }
+
+            // Attach click handler to every "Tiếp theo" button inside steps
+            steps.forEach((step, index) => {
+                const nextButton = step.querySelector('button[type="button"], button:not([type])');
+                if (nextButton) {
+                    nextButton.addEventListener("click", function (e) {
+                        e.preventDefault();
+
+                        // basic required check
+                        const input = step.querySelector("input, select, textarea");
+                        if (input && input.hasAttribute("required") && !input.value.trim()) {
+                            input.classList.add("is-invalid");
+                            return;
+                        } else if (input) {
+                            input.classList.remove("is-invalid");
+                        }
+
+                        if (index < steps.length - 1) {
+                            currentStep = index + 1;
+                            showStep(currentStep);
+                        }
+                    });
+                }
+            });
+
+            // Show first step initially
+            showStep(currentStep);
+
+            // Optional: File input display logic (used in multiple steps)
+            document.querySelectorAll('input[type="file"]').forEach(fileInput => {
+                const fileNameInput = fileInput
+                    .closest(".d-flex")
+                    .querySelector('input[readonly]');
+                fileInput.addEventListener("change", function () {
+                    if (this.files && this.files.length > 0) {
+                        fileNameInput.value = this.files[0].name;
+                    } else {
+                        fileNameInput.value = "";
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+
+</html>

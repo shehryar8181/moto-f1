@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg py-4 position-absolute w-100 top-0 start-0">
+        <div class="container">
+            <div class="d-flex d-lg-none justify-content-end w-100">
+                <button class="navbar-toggler bg-transparent"
+                    style="min-width:  50px!important; background: transparent !important; box-shadow: none !important;"
+                    type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+                    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon">
+                        <svg width="40" height="22" viewBox="0 0 40 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="39.6" height="4.4" rx="1" fill="#0F6CC1" />
+                            <rect y="8.8" width="39.6" height="4.4" rx="1" fill="#0F6CC1" />
+                            <rect y="17.6" width="39.6" height="4.4" rx="1" fill="#0F6CC1" />
+                        </svg>
+
+                    </span>
+                </button>
+            </div>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto gap-5 mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#home">HOME</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#work-section">HOW IT WORK</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#moto-f1">WHY MOTOF1</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#tem-section">TEM TOKEN</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            <img src="./assets/en.svg" alt="">
+                        </a>
+                        <ul class="dropdown-menu bg-transparent border-0">
+                            <li>
+                                <a class="dropdown-item" href="vt.html">
+                                    <img src="./assets/vt.svg" alt="">
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section overflow-visible">
+        <div class="container text-center">
+            <div>
+                <h1>TEM MOTO-F1</h1>
+                <h2>Your Bike, Your Bank.</h2>
+                <button class="rounded-3 mt-4 px-4 py-2" data-bs-toggle="modal" data-bs-target="#exampleModal">Request
+                    My Bike Loan</button>
+            </div>
+
+            <img src="./assets/laptop.png" class="hero-img" alt="">
+
+            <img src="./assets/hero-scan.svg" class="d-md-none" width="100%" alt="">
+        </div>
+        <img src="./assets/flash.svg" width="100%" class="flash d-none d-lg-block" style="pointer-events: none;" alt="">
+    </section>
+
+
+    <section class="second-section py-5">
+        <div class="container pt-5 text-center">
+            <h1 class="mb-4 text-uppercase">
+                Scan your plate. <br>
+                Get instant USDT.
+            </h1>
+            <p>Motorcycle-backed loans powered by TEM blockchain & AI credit scoring.</p>
+
+            <img class="mt-4 bike-img" src="./assets/bike.svg" alt="">
+        </div>
+    </section>
+
+    <section class="work-section pt-5">
+        <div id="work-section" class="work position-relative">
+            <div class="container pt-5 text-center">
+                <div class="mb-5">
+                    <h1 class="mb-4 text-uppercase">
+                        How it works
+                    </h1>
+                    <p>Simple. Transparent. Rewarding.</p>
+                </div>
+
+                <!-- desktop -->
+                <div class="row gy-4 d-none d-xl-flex">
+                    <div class="col-md-6 col-xl-4 d-flex flex-column gap-3">
+                        <div class="card text-start p-0 h-100">
+                            <div class="card-body">
+                                <h3>1. Scan Plate</h3>
+                                <p>Open the TEM MOTO-FI app
+                                    and scan your license plate.</p>
+                            </div>
+                            <img src="./assets/scan.svg" class="position-relative z-5" style="max-width: 400px;" alt="">
+                        </div>
+
+                        <div class="card text-start p-0 h-100">
+                            <div class="card-body pb-0 pe-0">
+                                <h3>2. AI Valuation</h3>
+                                <div class="d-flex justify-content-between align-items-start h-100">
+                                    <p>TEM-powered AI evaluates your bike’s value and credit score.</p>
+                                    <img src="./assets/ai.svg" class="position-relative z-5" width="100%" height="88%"
+                                        alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-xl-4">
+                        <div class="card text-start p-0 h-100">
+                            <div class="card-body">
+                                <h3>3. Instant Loan </h3>
+                                <p>Approval and USDT transfer within seconds.</p>
+                            </div>
+                            <img src="./assets/loan.svg" class="position-relative z-5" width="100%" alt="">
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-xl-4 d-flex flex-column gap-3">
+                        <div class="card text-start p-0 h-100">
+                            <div class="card-body pe-0 pb-0 d-flex justify-content-between align-items-start h-100">
+                                <div>
+                                    <h3>4. Repay & Save</h3>
+                                    <p>Repay using TEM to get fee discounts.</p>
+                                </div>
+                                <img src="./assets/repay.svg" class="position-relative z-5" width="270" height="100%"
+                                    alt="">
+                            </div>
+                        </div>
+
+                        <div class="card text-start p-0 h-100">
+                            <div class="card-body pe-0 pb-0 d-flex justify-content-between align-items-start h-100">
+                                <div>
+                                    <h3>5. Earn TEM</h3>
+                                    <p>Each loan request and <br> repayment triggers mining <br> rewards on blockchain.
+                                    </p>
+                                </div>
+                                <img src="./assets/earn.svg" class="position-absolute end-0 right-0 z-5" width="230"
+                                    height="100%" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- mobile -->
+                <div class="row gy-4 d-xl-none">
+                    <div class="col-md-6">
+                        <div class="card text-start p-0 h-100">
+                            <div class="card-body">
+                                <h3>1. Scan Plate</h3>
+                                <p>Open the TEM MOTO-FI app
+                                    and scan your license plate.</p>
+                            </div>
+                            <img src="./assets/scan.svg" class="position-relative z-5" style="max-width: 400px;" alt="">
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="card text-start p-0 h-100">
+                            <div class="card-body pb-0 pe-0">
+                                <h3>2. AI Valuation</h3>
+                                <p>TEM-powered AI evaluates your bike’s value and credit score.</p>
+                                <img src="./assets/ai.svg" class="position-relative z-5" width="100%" height="260"
+                                    alt="">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="card text-start p-0 h-100">
+                            <div class="card-body">
+                                <h3>3. Instant Loan </h3>
+                                <p>Approval and USDT transfer within seconds.</p>
+                            </div>
+                            <img src="./assets/loan.svg" class="position-relative z-5" width="100%" height="230" alt="">
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="card text-start p-0 h-100">
+                            <div class="card-body pe-0 pb-0 h-100">
+                                <div>
+                                    <h3>4. Repay & Save</h3>
+                                    <p>Repay using TEM to get fee discounts.</p>
+                                </div>
+                                <div class="d-flex justify-content-center">
+                                    <img src="./assets/mobile.svg" class="position-relative z-5" width="170" alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="card text-start p-0 h-100">
+                            <div class="card-body pe-0 pb-0 d-flex justify-content-between align-items-start h-100">
+                                <div>
+                                    <h3>5. Earn TEM</h3>
+                                    <p>Each loan request and <br class="d-none d-md-block"> repayment triggers mining
+                                        <br class="d-none d-md-block"> rewards on blockchain.
+                                    </p>
+                                </div>
+                                <img src="./assets/earn.svg" class="position-absolute end-0 right-0 z-5" width="230"
+                                    height="100%" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <img class="my-5 pt-5 d-none d-md-block " src="./assets/w-bottom.svg" width="100%" alt="">
+                <img class="my-5 pt-5 d-md-none" src="./assets/w-bottom.png" width="100%" alt="">
+            </div>
+        </div>
+
+
+        <div id="moto-f1" class="container pt-5 mt-5 text-center d-none  d-md-block">
+            <div class="mb-5">
+                <h1 class="mb-5 text-uppercase">
+                    Why Tem Moto-F1
+                </h1>
+
+                <img src="./assets/tem.svg" width="100%" alt="">
+
+                <img src="./assets/tem-bottom.svg" class="mt-5 pt-5" width="100%" alt="">
+            </div>
+        </div>
+
+        <img src="./assets/m-work.png" class="d-md-none mb-5" style="margin-top: -14rem;" width="100%" alt="">
+
+
+        <section id="tem-section" class="token-section">
+            <div class="container pb-md-5 pt-5">
+                <div class="text-center">
+                    <h1 class="mb-3 text-uppercase">
+                        TEM Token Utility
+                    </h1>
+
+                    <p>TEM is the engine of MOTO-FI.</p>
+                </div>
+
+                <div class="row gy-4 align-items-start pb-md-5">
+                    <div class="col-lg-6 d-flex flex-column gap-4">
+                        <div class="text-center text-lg-start">
+                            <h3>1. Fee Discounts</h3>
+                            <p>Pay execution & repayment fees in TEM and get discounts.</p>
+                        </div>
+
+                        <div class="text-center text-lg-start">
+                            <h3>2. Mining Rewards</h3>
+                            <p>Earn TEM for loan requests and repayments.</p>
+                        </div>
+
+                        <div class="d-lg-none text-center my-4">
+                            <img src="./assets/tem.png" width="80%" class="token-img" alt="">
+                        </div>
+
+                        <div class="text-center text-lg-start">
+                            <h3>3. Data & Trust Layer</h3>
+                            <p>All credit and loan data recorded on blockchain.</p>
+                        </div>
+
+                        <div class="text-center text-lg-start">
+                            <h3>4. Governance</h3>
+                            <p>TEM holders participate in platform voting and decisions.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 d-flex justify-content-end d-none d-lg-flex">
+                        <img src="./assets/tem.png" width="80%" class="token-img" alt="">
+                    </div>
+                </div>
+
+                <img src="./assets/token-bottom.svg" class="d-none d-md-block" width="100%" alt="">
+                <img src="./assets/m-token-bottom.svg" class="d-md-none" width="100%" alt="">
+            </div>
+        </section>
+
+        <div class="footer text-center py-5">
+            <div class="container">
+                <img class="d-md-none" src="./assets/bank.svg" width="100%" alt="">
+                <h1 class="text-uppercase mb-4">
+                    tem moto f1
+                </h1>
+                <button class="rounded-3 mt-4 px-4 py-3" data-bs-toggle="modal" data-bs-target="#exampleModal">Request
+                    My Bike Loan</button>
+                <img class="d-md-none" src="./assets/soon.svg" width="100%" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content p-2 p-md-4">
+                <div class="modal-header border-0">
+                    <h4 class="modal-title open" style="font-weight: 900; font-size: clamp(24px, 4vw, 36px);"
+                        id="exampleModalLabel">
+                        Register for TEM MOTOFI
+                    </h4>
+                    <button type="button" class="btn-close"
+                        style="min-width: 20px !important; position: absolute; top: 15px; right: 15px"
+                        data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="stepForm">
+                        <!-- STEP 1 -->
+                        <div class="step active">
+                            <div class="d-flex flex-column flex-md-row align-items-center gap-3">
+                                <input type="text" placeholder="Full Name"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px)"
+                                    class="form-control rounded-3 open py-3" />
+                                <button class="py-3 px-4 btn rounded-3 text-nowrap open">Next</button>
+                            </div>
+
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Customers will receive 10 TEM Tokens when registering for TEM MOTOFI.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    After successful registration, our support team will contact you directly.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Please enter accurate information so your registration can be processed.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- STEP 2 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row">
+                                <input type="text" placeholder="Address"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px)"
+                                    class="form-control rounded-3 open py-3" />
+                                <button class="py-3 px-4 btn rounded-3 text-nowrap open">Next</button>
+                            </div>
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Customers will receive 10 TEM Tokens when registering for TEM MOTOFI.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    After successful registration, our support team will contact you directly.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Please enter accurate information so your registration can be processed.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- STEP 3 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row">
+                                <input type="file" id="idCardFile" class="d-none" accept="image/*" />
+                                <input type="text" id="idCardFileName" placeholder="National ID Image"
+                                    class="form-control rounded-3 open py-3"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px);" readonly />
+                                <label for="idCardFile" style="background-color: #B4B4B4;"
+                                    class="py-3 px-4 btn rounded-3 text-nowrap open btn-primary border-0">
+                                    Upload Image
+                                </label>
+                                <button type="button" class="py-3 px-4 btn rounded-3 text-nowrap open">Next</button>
+                            </div>
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Customers will receive 10 TEM Tokens when registering for TEM MOTOFI.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    After successful registration, our support team will contact you directly.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Please enter accurate information so your registration can be processed.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- STEP 4 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row">
+                                <select class="form-select rounded-3 open py-3"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px);">
+                                    <option value="" selected disabled>Motorcycle Brand</option>
+                                    <option value="honda">Honda</option>
+                                    <option value="yamaha">Yamaha</option>
+                                    <option value="suzuki">Suzuki</option>
+                                    <option value="piaggio">Piaggio</option>
+                                    <option value="sym">SYM</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <button type="button" class="py-3 px-4 btn rounded-3 text-nowrap open">Next</button>
+                            </div>
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Customers will receive 10 TEM Tokens when registering for TEM MOTOFI.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    After successful registration, our support team will contact you directly.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Please enter accurate information so your registration can be processed.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- STEP 5 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row">
+                                <input type="text" placeholder="Motorcycle Model"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px)"
+                                    class="form-control rounded-3 open py-3" />
+                                <button class="py-3 px-4 btn rounded-3 text-nowrap open">Next</button>
+                            </div>
+
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Customers will receive 10 TEM Tokens when registering for TEM MOTOFI.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    After successful registration, our support team will contact you directly.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Please enter accurate information so your registration can be processed.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- STEP 6 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row">
+                                <input type="text" placeholder="Year of Manufacture"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px)"
+                                    class="form-control rounded-3 open py-3" />
+                                <button class="py-3 px-4 btn rounded-3 text-nowrap open">Next</button>
+                            </div>
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Customers will receive 10 TEM Tokens when registering for TEM MOTOFI.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    After successful registration, our support team will contact you directly.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Please enter accurate information so your registration can be processed.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- STEP 7 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row">
+                                <input type="text" placeholder="Mileage (km)"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px)"
+                                    class="form-control rounded-3 open py-3" />
+                                <button class="py-3 px-4 btn rounded-3 text-nowrap open">Next</button>
+                            </div>
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Customers will receive 10 TEM Tokens when registering for TEM MOTOFI.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    After successful registration, our support team will contact you directly.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Please enter accurate information so your registration can be processed.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- STEP 8 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row">
+                                <input type="file" class="d-none" accept="image/*" id="registrationFile" />
+                                <input type="text" placeholder="Vehicle Registration Image" readonly
+                                    class="form-control rounded-3 open py-3"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px)" />
+                                <label for="registrationFile" style="background-color: #B4B4B4;"
+                                    class="py-3 px-4 btn rounded-3 text-nowrap open btn-primary border-0">Upload
+                                    Image</label>
+                                <button class="py-3 px-4 btn rounded-3 text-nowrap open">Next</button>
+                            </div>
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Customers will receive 10 TEM Tokens when registering for TEM MOTOFI.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    After successful registration, our support team will contact you directly.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Please enter accurate information so your registration can be processed.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- STEP 9 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row">
+                                <input type="file" class="d-none" accept="image/*" id="plateFile" />
+                                <input type="text" placeholder="License Plate Image" readonly
+                                    class="form-control rounded-3 open py-3"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px)" />
+                                <label for="plateFile" style="background-color: #B4B4B4;"
+                                    class="py-3 px-4 btn rounded-3 text-nowrap open btn-primary border-0">Upload
+                                    Image</label>
+                                <button class="py-3 px-4 btn rounded-3 text-nowrap open">Next</button>
+                            </div>
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Customers will receive 10 TEM Tokens when registering for TEM MOTOFI.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    After successful registration, our support team will contact you directly.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Please enter accurate information so your registration can be processed.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- STEP 10 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row">
+                                <input type="file" class="d-none" accept="image/*" id="frontFile" />
+                                <input type="text" placeholder="Front View Image" readonly
+                                    class="form-control rounded-3 open py-3"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px)" />
+                                <label for="frontFile" style="background-color: #B4B4B4;"
+                                    class="py-3 px-4 btn rounded-3 text-nowrap open btn-primary border-0">Upload
+                                    Image</label>
+                                <button class="py-3 px-4 btn rounded-3 text-nowrap open">Next</button>
+                            </div>
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Customers will receive 10 TEM Tokens when registering for TEM MOTOFI.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    After successful registration, our support team will contact you directly.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Please enter accurate information so your registration can be processed.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- STEP 11 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row">
+                                <input type="file" class="d-none" accept="image/*" id="rearFile" />
+                                <input type="text" placeholder="Rear View Image" readonly
+                                    class="form-control rounded-3 open py-3"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px)" />
+                                <label for="rearFile" style="background-color: #B4B4B4;"
+                                    class="py-3 px-4 btn rounded-3 text-nowrap open btn-primary border-0">Upload
+                                    Image</label>
+                                <button class="py-3 px-4 btn rounded-3 text-nowrap open">Next</button>
+                            </div>
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Customers will receive 10 TEM Tokens when registering for TEM MOTOFI.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    After successful registration, our support team will contact you directly.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Please enter accurate information so your registration can be processed.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- STEP 12 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row">
+                                <input type="file" class="d-none" accept="image/*" id="rightSideFile" />
+                                <input type="text" placeholder="Right Side View Image" readonly
+                                    class="form-control rounded-3 open py-3"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px)" />
+                                <label for="rightSideFile" style="background-color: #B4B4B4;"
+                                    class="py-3 px-4 btn rounded-3 text-nowrap open btn-primary border-0">Upload
+                                    Image</label>
+                                <button class="py-3 px-4 btn rounded-3 text-nowrap open">Next</button>
+                            </div>
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Customers will receive 10 TEM Tokens when registering for TEM MOTOFI.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    After successful registration, our support team will contact you directly.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Please enter accurate information so your registration can be processed.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- STEP 13 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row">
+                                <input type="file" class="d-none" accept="image/*" id="leftSideFile" />
+                                <input type="text" placeholder="Left Side View Image" readonly
+                                    class="form-control rounded-3 open py-3"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px)" />
+                                <label for="leftSideFile" style="background-color: #B4B4B4;"
+                                    class="py-3 px-4 btn rounded-3 text-nowrap open btn-primary border-0">Upload
+                                    Image</label>
+                                <button class="py-3 px-4 btn rounded-3 text-nowrap open">Next</button>
+                            </div>
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Customers will receive 10 TEM Tokens when registering for TEM MOTOFI.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    After successful registration, our support team will contact you directly.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Please enter accurate information so your registration can be processed.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- STEP 14 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row">
+                                <input type="file" class="d-none" accept="image/*" id="damageFile" />
+                                <input type="text" placeholder="Damaged Parts Image (if any)" readonly
+                                    class="form-control rounded-3 open py-3"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px)" />
+                                <label for="damageFile" style="background-color: #B4B4B4;"
+                                    class="py-3 px-4 btn rounded-3 text-nowrap open btn-primary border-0">Upload
+                                    Image</label>
+                                <button class="py-3 px-4 btn rounded-3 text-nowrap open">Next</button>
+                            </div>
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Customers will receive 10 TEM Tokens when registering for TEM MOTOFI.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    After successful registration, our support team will contact you directly.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Please enter accurate information so your registration can be processed.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- STEP 15 -->
+                        <div class="step">
+                            <div class="d-flex align-items-center gap-3 flex-column flex-md-row">
+                                <input type="text" placeholder="Loan Amount (USDT)"
+                                    style="border: 3px solid #020E1B; font-size: clamp(16px, 2vw, 21px)"
+                                    class="form-control rounded-3 open py-3" />
+                                <button class="py-3 px-4 btn rounded-3 text-nowrap open">Next</button>
+                            </div>
+                            <ul
+                                class="text-center text-md-start d-flex flex-column align-items-center align-items-md-start px-3 mt-4">
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Customers will receive 10 TEM Tokens when registering for TEM MOTOFI.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    After successful registration, our support team will contact you directly.
+                                </li>
+                                <li style="font-size: clamp(14px, 1.4vw, 17px)" class="open">
+                                    Please enter accurate information so your registration can be processed.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- STEP 16 (Review + Confirm) -->
+                        <div class="step">
+                            <div class="table-responsive">
+                                <table class="table custom-table w-100 mb-0">
+                                    <thead>
+                                        <tr>
+                                            <th style="width: 230px;">Field</th>
+                                            <th>Information</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Full Name</td>
+                                            <td>Sample</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Phone Number</td>
+                                            <td>Sample</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Address</td>
+                                            <td>Sample</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Brand</td>
+                                            <td>Sample</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Model</td>
+                                            <td>Sample</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Year</td>
+                                            <td>Sample</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Mileage</td>
+                                            <td>Sample</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Loan Amount</td>
+                                            <td>Sample</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="form-check mt-3">
+                                <input class="form-check-input" type="checkbox" id="checkDefault" />
+                                <label class="form-check-label open" for="checkDefault">
+                                    By confirming, you agree to provide and allow the use of your personal information.
+                                </label>
+                            </div>
+
+                            <button class="w-100 py-3 px-4 rounded-4 my-3" style="max-width: 100%;">Register</button>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const steps = document.querySelectorAll(".step");
+            let currentStep = 0;
+
+            function showStep(index) {
+                steps.forEach((step, i) => {
+                    step.classList.toggle("active", i === index);
+                });
+            }
+
+            // Attach click handler to every "Tiếp theo" button inside steps
+            steps.forEach((step, index) => {
+                const nextButton = step.querySelector('button[type="button"], button:not([type])');
+                if (nextButton) {
+                    nextButton.addEventListener("click", function (e) {
+                        e.preventDefault();
+
+                        // basic required check
+                        const input = step.querySelector("input, select, textarea");
+                        if (input && input.hasAttribute("required") && !input.value.trim()) {
+                            input.classList.add("is-invalid");
+                            return;
+                        } else if (input) {
+                            input.classList.remove("is-invalid");
+                        }
+
+                        if (index < steps.length - 1) {
+                            currentStep = index + 1;
+                            showStep(currentStep);
+                        }
+                    });
+                }
+            });
+
+            // Show first step initially
+            showStep(currentStep);
+
+            // Optional: File input display logic (used in multiple steps)
+            document.querySelectorAll('input[type="file"]').forEach(fileInput => {
+                const fileNameInput = fileInput
+                    .closest(".d-flex")
+                    .querySelector('input[readonly]');
+                fileInput.addEventListener("change", function () {
+                    if (this.files && this.files.length > 0) {
+                        fileNameInput.value = this.files[0].name;
+                    } else {
+                        fileNameInput.value = "";
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+
+</html>
